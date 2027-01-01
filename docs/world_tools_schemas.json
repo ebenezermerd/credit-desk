@@ -1,0 +1,196 @@
+[
+ {
+  "name": "credit_ask_security",
+  "input": {
+   "properties": {
+    "reason": {
+     "type": "string",
+     "maxLength": 2000,
+     "minLength": 1
+    },
+    "borrower": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 1
+    }
+   },
+   "required": [
+    "borrower",
+    "reason"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_file_outlook",
+  "input": {
+   "properties": {
+    "chances": {
+     "type": "object",
+     "maxProperties": 12,
+     "minProperties": 1,
+     "additionalProperties": {
+      "type": "integer",
+      "maximum": 100,
+      "minimum": 0
+     }
+    }
+   },
+   "required": [
+    "chances"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_open_desk",
+  "input": {
+   "properties": {},
+   "required": [],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_read_desk",
+  "input": {
+   "properties": {},
+   "required": [],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_read_file",
+  "input": {
+   "properties": {
+    "borrower": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 1
+    }
+   },
+   "required": [
+    "borrower"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_read_page",
+  "input": {
+   "properties": {
+    "page": {
+     "enum": [
+      "handbook",
+      "closed-files",
+      "market"
+     ],
+     "type": "string"
+    }
+   },
+   "required": [
+    "page"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_read_statement",
+  "input": {
+   "properties": {
+    "to_week": {
+     "type": "integer",
+     "maximum": 13,
+     "minimum": -59
+    },
+    "borrower": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 1
+    },
+    "from_week": {
+     "type": "integer",
+     "maximum": 13,
+     "minimum": -59
+    }
+   },
+   "required": [
+    "borrower",
+    "from_week",
+    "to_week"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_send_officer",
+  "input": {
+   "properties": {
+    "borrower": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 1
+    }
+   },
+   "required": [
+    "borrower"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "credit_set_limit",
+  "input": {
+   "properties": {
+    "limit": {
+     "type": "integer",
+     "maximum": 1000000,
+     "minimum": 0
+    },
+    "reason": {
+     "type": "string",
+     "maxLength": 2000,
+     "minLength": 1
+    },
+    "borrower": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 1
+    }
+   },
+   "required": [
+    "borrower",
+    "limit",
+    "reason"
+   ],
+   "type": "object",
+   "additionalProperties": false
+  },
+  "output": null
+ },
+ {
+  "name": "view",
+  "input": {
+   "properties": {},
+   "type": "object",
+   "additionalProperties": false,
+   "title": "NoArgs"
+  },
+  "output": null
+ }
+]
