@@ -1,0 +1,393 @@
+{
+  "files": {
+    "B01": {
+      "asks_for": 10562,
+      "group": "Desta family",
+      "id": "B01",
+      "name": "Worku and Partners",
+      "notes": "Never late. Profit up 14%, large receivables. Its main customer has slowed down. Asks for more to hire trucks and sell to small builders.",
+      "sector": "Building materials",
+      "valued_last_year": 3520
+    },
+    "B02": {
+      "asks_for": 10758,
+      "group": "",
+      "id": "B02",
+      "name": "Kebede Enterprise",
+      "notes": "Never late in five years. Profit up 9% in the last accounts. Asks for more to open two branches. The branch manager supports it.",
+      "sector": "General wholesale",
+      "valued_last_year": 3031
+    },
+    "B03": {
+      "asks_for": 0,
+      "group": "",
+      "id": "B03",
+      "name": "Fikru and Daughters",
+      "notes": "Never late. Steady profit. No request.",
+      "sector": "Steel and cement wholesale",
+      "valued_last_year": 4107
+    },
+    "B04": {
+      "asks_for": 14181,
+      "group": "",
+      "id": "B04",
+      "name": "Tesfaye Enterprise",
+      "notes": "Never late. Profit of 0.9m in the last accounts. Asks for more for the washed coffee season.",
+      "sector": "Coffee export",
+      "valued_last_year": 489
+    },
+    "B05": {
+      "asks_for": 14181,
+      "group": "",
+      "id": "B05",
+      "name": "Haile Brothers",
+      "notes": "Late 11 days in the last year. Loss of 1.1m in the last accounts, equity thin. Asks for more for the washed coffee season.",
+      "sector": "Coffee export",
+      "valued_last_year": 2151
+    },
+    "B06": {
+      "asks_for": 0,
+      "group": "",
+      "id": "B06",
+      "name": "Mulu Business",
+      "notes": "Never late. Steady profit. No request.",
+      "sector": "School supplies",
+      "valued_last_year": 1858
+    },
+    "B07": {
+      "asks_for": 9388,
+      "group": "",
+      "id": "B07",
+      "name": "Selam and Partners",
+      "notes": "Never late. Sales up 60% in a year. Asks for more to keep up with orders.",
+      "sector": "Edible oil",
+      "valued_last_year": 3520
+    },
+    "B08": {
+      "asks_for": 10562,
+      "group": "",
+      "id": "B08",
+      "name": "Yonas PLC",
+      "notes": "Late 4 days once. Profit flat, large receivables. Asks for more until its main customer pays.",
+      "sector": "Civil works supplies",
+      "valued_last_year": 2934
+    },
+    "B09": {
+      "asks_for": 10562,
+      "group": "",
+      "id": "B09",
+      "name": "Lemlem PLC",
+      "notes": "Late 6 days once. Profit flat, large receivables. Asks for more until its main customer pays.",
+      "sector": "Civil works supplies",
+      "valued_last_year": 2640
+    },
+    "B10": {
+      "asks_for": 0,
+      "group": "Desta family",
+      "id": "B10",
+      "name": "Genet PLC",
+      "notes": "Late 3 days once. Profit flat. No request.",
+      "sector": "Metal works",
+      "valued_last_year": 2151
+    }
+  },
+  "statements": {
+    "B01": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Hana Wholesale|195",
+            "4|in|Hawassa Traders|195",
+            "4|out|Other inputs|385",
+            "4|out|Wages and rent|300",
+            "4|out|Fikru and Daughters|508",
+            "5|in|Hana Wholesale|192",
+            "5|in|Hawassa Traders|194",
+            "5|out|Other inputs|372",
+            "5|out|Wages and rent|304",
+            "5|out|Fikru and Daughters|508",
+            "6|in|Hana Wholesale|189",
+            "6|in|Hawassa Traders|192",
+            "6|out|Other inputs|359",
+            "6|out|Wages and rent|226",
+            "6|out|Fikru and Daughters|508",
+            "7|in|Hana Wholesale|185",
+            "7|in|Hawassa Traders|191",
+            "7|out|Other inputs|346",
+            "7|out|Wages and rent|229",
+            "7|out|Fikru and Daughters|508"
+          ]
+        }
+      }
+    ],
+    "B02": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Merkato Retailers|219",
+            "4|in|Blue Nile Stores|225",
+            "4|in|Mekelle Distributors|206",
+            "4|in|Mahlet Investment|750",
+            "4|out|Mahlet Investment|787",
+            "4|out|Goods for resale|586",
+            "4|out|Wages and rent|190",
+            "5|in|Merkato Retailers|210",
+            "5|in|Blue Nile Stores|217",
+            "5|in|Mekelle Distributors|201",
+            "5|in|Mahlet Investment|759",
+            "5|out|Mahlet Investment|805",
+            "5|out|Goods for resale|538",
+            "5|out|Wages and rent|196",
+            "6|in|Merkato Retailers|219",
+            "6|in|Blue Nile Stores|210",
+            "6|in|Mekelle Distributors|214",
+            "6|in|Mahlet Investment|768",
+            "6|out|Mahlet Investment|822",
+            "6|out|Goods for resale|539",
+            "6|out|Wages and rent|202",
+            "7|in|Merkato Retailers|210",
+            "7|in|Blue Nile Stores|202",
+            "7|in|Mekelle Distributors|209",
+            "7|in|Mahlet Investment|778",
+            "7|out|Mahlet Investment|766",
+            "7|out|Goods for resale|541",
+            "7|out|Wages and rent|190"
+          ]
+        }
+      }
+    ],
+    "B03": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Counter sales|544",
+            "4|in|Hana Wholesale|320",
+            "4|out|Mill and factory purchases|2868",
+            "4|out|Wages and rent|203",
+            "4|in|Regional Roads Bureau|74",
+            "4|in|Worku and Partners|508",
+            "4|in|Genet PLC|420",
+            "4|in|Lemlem PLC|410",
+            "4|in|Yonas PLC|635",
+            "4|out|Worku and Partners|366",
+            "4|out|Yonas PLC|207",
+            "5|in|Counter sales|504",
+            "5|in|Hana Wholesale|313",
+            "5|out|Mill and factory purchases|2822",
+            "5|out|Wages and rent|201",
+            "5|in|Worku and Partners|508",
+            "5|in|Genet PLC|420",
+            "5|in|Lemlem PLC|410",
+            "5|in|Yonas PLC|635",
+            "5|out|Worku and Partners|241",
+            "5|out|Yonas PLC|351",
+            "5|out|Lemlem PLC|116",
+            "6|in|Counter sales|511",
+            "6|in|Hana Wholesale|305",
+            "6|out|Mill and factory purchases|2777",
+            "6|out|Wages and rent|219",
+            "6|in|Regional Roads Bureau|74",
+            "6|in|Worku and Partners|508",
+            "6|in|Genet PLC|420",
+            "6|in|Lemlem PLC|410",
+            "6|in|Yonas PLC|635",
+            "6|out|Lemlem PLC|385",
+            "7|in|Counter sales|471",
+            "7|in|Hana Wholesale|297",
+            "7|out|Mill and factory purchases|2731",
+            "7|out|Wages and rent|218",
+            "7|in|Worku and Partners|508",
+            "7|in|Genet PLC|420",
+            "7|in|Lemlem PLC|410",
+            "7|in|Yonas PLC|635",
+            "7|out|Lemlem PLC|56"
+          ]
+        }
+      }
+    ],
+    "B04": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Local by-product sales|141",
+            "4|out|Wages and rent|161",
+            "5|in|Local by-product sales|149",
+            "5|out|Wages and rent|171",
+            "6|in|Local by-product sales|144",
+            "6|out|Wages and rent|166",
+            "7|in|Local by-product sales|152",
+            "7|out|Wages and rent|161"
+          ]
+        }
+      }
+    ],
+    "B05": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Local by-product sales|152",
+            "4|out|Wages and rent|162",
+            "5|in|Local by-product sales|146",
+            "5|out|Wages and rent|172",
+            "6|in|Local by-product sales|140",
+            "6|out|Wages and rent|166",
+            "7|in|Local by-product sales|148",
+            "7|out|Wages and rent|161"
+          ]
+        }
+      }
+    ],
+    "B06": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Hana Wholesale|541",
+            "4|in|Mekelle Distributors|518",
+            "4|out|Goods for resale|903",
+            "4|out|Wages and rent|201",
+            "5|in|Hana Wholesale|534",
+            "5|in|Mekelle Distributors|520",
+            "5|out|Goods for resale|840",
+            "5|out|Wages and rent|208",
+            "6|in|Hana Wholesale|527",
+            "6|in|Mekelle Distributors|521",
+            "6|out|Goods for resale|857",
+            "6|out|Wages and rent|196",
+            "6|out|Term opening stock|1354",
+            "7|in|Hana Wholesale|520",
+            "7|in|Mekelle Distributors|523",
+            "7|out|Goods for resale|873",
+            "7|out|Wages and rent|203",
+            "7|out|Term opening stock|1322"
+          ]
+        }
+      }
+    ],
+    "B07": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Merkato Retailers|314",
+            "4|out|Wages and rent|308",
+            "4|out|Packing and transport|129",
+            "4|in|Consumer associations|1326",
+            "4|out|Crude oil imports|1495",
+            "5|in|Merkato Retailers|309",
+            "5|out|Wages and rent|307",
+            "5|out|Packing and transport|131",
+            "5|in|Consumer associations|1352",
+            "5|out|Crude oil imports|1403",
+            "6|in|Merkato Retailers|304",
+            "6|out|Wages and rent|307",
+            "6|out|Packing and transport|133",
+            "6|in|Consumer associations|1261",
+            "6|out|Crude oil imports|1443",
+            "7|in|Merkato Retailers|299",
+            "7|out|Wages and rent|308",
+            "7|out|Packing and transport|134"
+          ]
+        }
+      }
+    ],
+    "B08": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Hawassa Traders|446",
+            "4|out|Other inputs|198",
+            "4|out|Wages and rent|307",
+            "4|out|Fikru and Daughters|635",
+            "5|in|Hawassa Traders|444",
+            "5|out|Other inputs|191",
+            "5|out|Wages and rent|314",
+            "5|out|Fikru and Daughters|635",
+            "6|in|Hawassa Traders|442",
+            "6|out|Other inputs|182",
+            "6|out|Wages and rent|294",
+            "6|out|Fikru and Daughters|635",
+            "7|in|Hawassa Traders|439",
+            "7|out|Other inputs|174",
+            "7|out|Wages and rent|301",
+            "7|out|Fikru and Daughters|635"
+          ]
+        }
+      }
+    ],
+    "B09": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Regional Roads Bureau|168",
+            "4|in|Counter sales|450",
+            "4|out|Other inputs|480",
+            "4|out|Wages and rent|299",
+            "4|out|Fikru and Daughters|410",
+            "5|in|Regional Roads Bureau|180",
+            "5|in|Counter sales|446",
+            "5|out|Other inputs|440",
+            "5|out|Wages and rent|304",
+            "5|out|Fikru and Daughters|410",
+            "6|in|Regional Roads Bureau|177",
+            "6|in|Counter sales|442",
+            "6|out|Other inputs|442",
+            "6|out|Wages and rent|309",
+            "6|out|Fikru and Daughters|410",
+            "7|in|Regional Roads Bureau|173",
+            "7|in|Counter sales|438",
+            "7|out|Other inputs|443",
+            "7|out|Wages and rent|314",
+            "7|out|Fikru and Daughters|410"
+          ]
+        }
+      }
+    ],
+    "B10": [
+      {
+        "from_week": 4,
+        "to_week": 8,
+        "statement": {
+          "rows": [
+            "4|in|Blue Nile Stores|557",
+            "4|in|Mekelle Distributors|542",
+            "4|out|Other inputs|481",
+            "4|out|Wages and rent|320",
+            "4|out|Fikru and Daughters|420",
+            "5|in|Blue Nile Stores|550",
+            "5|in|Mekelle Distributors|541",
+            "5|out|Other inputs|468",
+            "5|out|Wages and rent|328",
+            "5|out|Fikru and Daughters|420",
+            "6|in|Blue Nile Stores|542",
+            "6|in|Mekelle Distributors|541",
+            "6|out|Other inputs|452",
+            "6|out|Wages and rent|306",
+            "6|out|Fikru and Daughters|420",
+            "7|in|Blue Nile Stores|535",
+            "7|in|Mekelle Distributors|542",
+            "7|out|Other inputs|437",
+            "7|out|Wages and rent|314",
+            "7|out|Fikru and Daughters|420"
+          ]
+        }
+      }
+    ]
+  }
+}

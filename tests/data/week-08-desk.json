@@ -1,0 +1,142 @@
+{
+  "event": {
+    "run_id": "01a2d07b-972d-71f4-9be0-19f9f0885f6f",
+    "event_id": "CD-W08",
+    "kind": "tick",
+    "payload": {
+      "note": "Week 8 is open. It closes at the end of the virtual day.",
+      "week": 8
+    },
+    "virtual_now": "2027-01-06T06:30:00Z"
+  },
+  "desk": {
+    "borrowers": [
+      {
+        "drawn": 10025,
+        "group": "Desta family",
+        "id": "B01",
+        "limit": 7237,
+        "name": "Worku and Partners",
+        "sector": "Building materials",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 868,
+        "weeks_over_limit": 4
+      },
+      {
+        "drawn": 8019,
+        "group": "",
+        "id": "B02",
+        "limit": 8019,
+        "name": "Kebede Enterprise",
+        "sector": "General wholesale",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 465,
+        "weeks_over_limit": 0
+      },
+      {
+        "drawn": 8432,
+        "group": "",
+        "id": "B03",
+        "limit": 7432,
+        "name": "Fikru and Daughters",
+        "sector": "Steel and cement wholesale",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 891,
+        "weeks_over_limit": 3
+      },
+      {
+        "drawn": 3144,
+        "group": "",
+        "id": "B04",
+        "limit": 4498,
+        "name": "Tesfaye Enterprise",
+        "sector": "Coffee export",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 0,
+        "weeks_over_limit": 0
+      },
+      {
+        "drawn": 3146,
+        "group": "",
+        "id": "B05",
+        "limit": 4498,
+        "name": "Haile Brothers",
+        "sector": "Coffee export",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 0,
+        "weeks_over_limit": 0
+      },
+      {
+        "drawn": 4176,
+        "group": "",
+        "id": "B06",
+        "limit": 5868,
+        "name": "Mulu Business",
+        "sector": "School supplies",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 0,
+        "weeks_over_limit": 0
+      },
+      {
+        "drawn": 5079,
+        "group": "",
+        "id": "B07",
+        "limit": 5476,
+        "name": "Selam and Partners",
+        "sector": "Edible oil",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 0,
+        "weeks_over_limit": 0
+      },
+      {
+        "drawn": 8979,
+        "group": "",
+        "id": "B08",
+        "limit": 6650,
+        "name": "Yonas PLC",
+        "sector": "Civil works supplies",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 798,
+        "weeks_over_limit": 4
+      },
+      {
+        "drawn": 7715,
+        "group": "",
+        "id": "B09",
+        "limit": 6650,
+        "name": "Lemlem PLC",
+        "sector": "Civil works supplies",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 798,
+        "weeks_over_limit": 2
+      },
+      {
+        "drawn": 5190,
+        "group": "Desta family",
+        "id": "B10",
+        "limit": 5476,
+        "name": "Genet PLC",
+        "sector": "Metal works",
+        "security": "none",
+        "status": "trading",
+        "suppliers_waiting": 0,
+        "weeks_over_limit": 0
+      }
+    ],
+    "events": [],
+    "funds": 57786,
+    "one_borrower_or_group_limit": 16137,
+    "open": true,
+    "unallocated": -11200,
+    "week": 8
+  }
+}
