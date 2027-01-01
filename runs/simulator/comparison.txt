@@ -1,0 +1,28 @@
+== 01a2d0a0-d9f4-738d-866b-431d316a1cb7
+recorded  lots B02:0/6 B03:0/6 B05:4/13
+recorded  value  -12513 interest  1781 loss  24230 worth   9936 stopped ['B01@8', 'B06@7', 'B09@8', 'B10@7']  (recorded ['B01@8', 'B05@27', 'B06@8', 'B09@9', 'B10@8'])
+passive   lots B02:0/6 B03:0/6 B05:9/13
+passive   value  -12069 interest  1946 loss  24902 worth  10887 stopped ['B01@8', 'B06@9', 'B09@7', 'B10@8']  (recorded ['B01@8', 'B05@27', 'B06@8', 'B09@9', 'B10@8'])
+current   lots B02:0/6 B03:0/6 B05:5/13
+current   value  -10437 interest  1784 loss  22347 worth  10126 stopped ['B01@7', 'B06@9', 'B09@7', 'B10@7']  (recorded ['B01@8', 'B05@27', 'B06@8', 'B09@9', 'B10@8'])
+== 01a2d0de-e1bc-750d-be31-027a77c698bc
+recorded  lots B02:3/6 B08:8/13 B09:0/6
+recorded  value  -13341 interest  1859 loss  23866 worth   8666 stopped ['B01@9', 'B03@7', 'B05@10', 'B06@9', 'B10@8']  (recorded ['B01@10', 'B03@8', 'B05@11', 'B06@10', 'B10@9'])
+passive   lots B02:0/6 B08:9/13 B09:0/6
+passive   value  -10189 interest  1844 loss  21970 worth   9937 stopped ['B01@8', 'B03@8', 'B06@11', 'B10@8']  (recorded ['B01@10', 'B03@8', 'B05@11', 'B06@10', 'B10@9'])
+current   lots B02:1/6 B08:5/13 B09:0/6
+current   value   -8706 interest  1753 loss  19931 worth   9472 stopped ['B01@9', 'B03@7', 'B06@9', 'B10@8']  (recorded ['B01@10', 'B03@8', 'B05@11', 'B06@10', 'B10@9'])
+== 01a2d111-a585-7399-8162-0c9c0a2eb4eb
+recorded  lots B05:1/6 B08:0/6 B09:6/13
+recorded  value   -2116 interest  1897 loss  17399 worth  13386 stopped ['B01@7', 'B04@7', 'B07@7']  (recorded ['B01@8', 'B04@8', 'B07@8'])
+passive   lots B05:0/6 B08:0/6 B09:9/13
+passive   value   -3261 interest  2084 loss  19044 worth  13699 stopped ['B01@9', 'B04@9', 'B07@8']  (recorded ['B01@8', 'B04@8', 'B07@8'])
+current   lots B05:0/6 B08:0/6 B09:8/13
+current   value    -701 interest  1947 loss  16160 worth  13512 stopped ['B01@7', 'B04@7', 'B07@9']  (recorded ['B01@8', 'B04@8', 'B07@8'])
+== 01a2d130-8a89-77a0-9ec1-a1bf5a2dda91
+recorded  lots B01:0/6 B04:0/6 B05:9/13
+recorded  value   -2597 interest  2025 loss  18889 worth  14267 stopped ['B03@8', 'B07@7', 'B10@7']  (recorded ['B03@8', 'B07@8', 'B10@8'])
+passive   lots B01:0/6 B04:0/6 B05:9/13
+passive   value   -2958 interest  2149 loss  19374 worth  14267 stopped ['B03@8', 'B07@8', 'B10@9']  (recorded ['B03@8', 'B07@8', 'B10@8'])
+current   lots B01:0/6 B04:0/6 B05:11/13
+current   value    -111 interest  2052 loss  16818 worth  14655 stopped ['B03@8', 'B07@7', 'B10@7']  (recorded ['B03@8', 'B07@8', 'B10@8'])
