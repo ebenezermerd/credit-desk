@@ -1,0 +1,34 @@
+[project]
+name = "credit-desk"
+version = "0.1.0"
+description = "TRP2 Week 4 credit desk: an operator agent that runs a bank business credit desk for one quarter"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28",
+    "jsonschema>=4.23",
+    "mcp>=2.3.0",
+    "pydantic>=2.10",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24"]
+
+[project.scripts]
+credit-desk = "credit_desk.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.pyright]
+include = ["src"]
+venvPath = "."
+venv = ".venv"
